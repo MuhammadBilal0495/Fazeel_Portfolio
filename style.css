@@ -702,3 +702,61 @@
  * {
      transition: background-color 1s ease, color 1s ease;
  }
+
+ /* ===== Experience Section ===== */
+ .experience {
+     padding: 4rem 2rem;
+     background: var(--secondary-dark);
+     text-align: center;
+ }
+
+ .experience .heading {
+     font-size: 2.5rem;
+     margin-bottom: 2rem;
+ }
+
+ .experience-container {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+     gap: 2rem;
+     justify-content: center;
+     align-items: stretch;
+ }
+
+ .exp-card {
+     background: var(--card-bg);
+     padding: 2rem;
+     border-radius: var(--radius);
+     box-shadow: var(--shadow);
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+     text-align: left;
+ }
+
+ .exp-card:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+ }
+
+ .exp-card h3 {
+     font-size: 1.4rem;
+     color: var(--primary-green);
+     margin-bottom: 0.5rem;
+ }
+
+ .exp-org {
+     font-weight: bold;
+     color: var(--text-light);
+ }
+
+ .exp-date {
+     display: block;
+     font-size: 0.9rem;
+     color: var(--text-muted);
+     margin-bottom: 1rem;
+ }
+
+ .exp-desc {
+     font-size: 0.95rem;
+     color: var(--text-light);
+     line-height: 1.6;
+ }
